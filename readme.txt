@@ -1,1 +1,1 @@
-Readme: notes and practice files for learning git.
+Readme: notes and practice files for our git practice project.
