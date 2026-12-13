@@ -1,1 +1,1 @@
-this is the readme
+Readme: notes and practice files for learning git.
